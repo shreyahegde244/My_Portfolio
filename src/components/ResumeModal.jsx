@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, Download, FileText, ExternalLink } from 'lucide-react';
+import { X, Download } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function ResumeModal({ onClose }) {
@@ -18,11 +18,11 @@ export default function ResumeModal({ onClose }) {
   return (
     <div className="modal-overlay" onClick={onClose} role="dialog" aria-modal="true">
       <div className="modal-container" style={{ maxWidth: '840px' }} onClick={(e) => e.stopPropagation()}>
-        
+
         <div className="modal-header-sticky">
           <div className="modal-header-title">
             <span style={{ display: 'inline-block', width: '8px', height: '8px', background: '#00167A', borderRadius: '50%' }}></span>
-            <span>Curriculum Vitae (CV) Preview</span>
+            <span>Resume Preview</span>
           </div>
           <button className="modal-close-btn" onClick={onClose} aria-label="Close modal">
             <X size={18} />
@@ -31,12 +31,12 @@ export default function ResumeModal({ onClose }) {
 
         <div className="modal-body">
           <div className="resume-view-paper">
-            
-            {/* CV Header */}
+
+            {/* Resume Header */}
             <div className="resume-header">
               <div className="resume-header-brand">
-                <h2 className="resume-header-name">SHREYA HEGDE</h2>
-                <div className="resume-header-title">AI Product Design | Conversational UX | UI/UX Design</div>
+                <h2 className="resume-header-name">Shreya Hegde</h2>
+                <div className="resume-header-title">Product Designer | UI/UX Designer</div>
               </div>
               <div className="resume-contact-details">
                 <div>{portfolioData.personal.location}</div>
@@ -50,28 +50,32 @@ export default function ResumeModal({ onClose }) {
               </div>
             </div>
 
-            {/* Career Summary */}
+            {/* Summary */}
             <div className="resume-block">
-              <h4 className="resume-block-title">Career Summary</h4>
+              <h4 className="resume-block-title">Summary</h4>
               <p className="resume-block-text">
-                Product Designer specializing in AI and conversational UX. Proven experience in driving prompt engineering strategies for generative AI interactions and translating complex prompt workflows into intuitive chatbot and dashboard experiences. Strongly rooted in rigorous user research and rapid prototyping.
+                {portfolioData.personal.summary}
               </p>
             </div>
 
-            {/* Education */}
+            {/* Skills */}
             <div className="resume-block">
-              <h4 className="resume-block-title">Education</h4>
-              {portfolioData.education.map((edu) => (
-                <div key={edu.id} className="resume-exp-item">
-                  <div className="resume-exp-headline">
-                    <span className="resume-exp-role">{edu.degree}</span>
-                    <span className="resume-exp-duration">{edu.duration}</span>
-                  </div>
-                  <p className="resume-exp-desc" style={{ color: '#00167A', fontWeight: 500 }}>
-                    {edu.institution}
-                  </p>
-                </div>
-              ))}
+              <h4 className="resume-block-title">Skills</h4>
+              <p className="resume-competency-line">
+                <strong>Product Design:</strong> Interaction design, visual design, user flows, information architecture, wireframing, typography, layout, high-fidelity prototyping, mobile app design (iOS and hybrid), responsive web design, dashboard design, UX writing
+              </p>
+              <p className="resume-competency-line">
+                <strong>User Research:</strong> User interviews, usability testing, competitive analysis, heuristic evaluation, personas, journey mapping
+              </p>
+              <p className="resume-competency-line">
+                <strong>AI Design:</strong> AI-assisted prototyping, conversational UX, chatbot design, prompt engineering
+              </p>
+              <p className="resume-competency-line">
+                <strong>Tools:</strong> Figma, Figma AI, Adobe XD, Miro, Photoshop, Illustrator, Claude, Lovable, Stitch, Antigravity
+              </p>
+              <p className="resume-competency-line">
+                <strong>Languages:</strong> English, Hindi, Kannada
+              </p>
             </div>
 
             {/* Experience */}
@@ -92,52 +96,38 @@ export default function ResumeModal({ onClose }) {
               ))}
             </div>
 
-            {/* Skills and Tooling */}
-            <div className="resume-block">
-              <h4 className="resume-block-title">Skills and Tooling</h4>
-              <p className="resume-competency-line">
-                <strong>AI & Conversational:</strong> AI Product Design, Conversational UX, Prompt Engineering, Chatbot Design, Dashboard Design, UX Writing
-              </p>
-              <p className="resume-competency-line">
-                <strong>UX Research:</strong> User Interviews, Competitive Analysis, Usability Testing, Heuristic Evaluation, Card Sorting, Empathy Mapping
-              </p>
-              <p className="resume-competency-line">
-                <strong>UX/UI Design:</strong> User Flows, Information Architecture, Wireframing, Prototyping, UI Design
-              </p>
-              <p className="resume-competency-line">
-                <strong>Software & Platforms:</strong> Figma, Adobe XD, Miro, Photoshop, Illustrator, Design.com, Antigravity, Figma AI, Claude, Stitch, Lovable
-              </p>
-            </div>
-
             {/* Projects */}
             <div className="resume-block">
               <h4 className="resume-block-title">Projects</h4>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.75rem' }}>
                 <div className="resume-project-item" style={{ padding: '0.65rem 0.85rem', background: '#F8FAFC', borderRadius: '6px', border: '1px solid #E2E8F0' }}>
-                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Conversational AI Chatbot</strong>
-                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>AI Product Design · Conversational UX · Prototyping</p>
+                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Organi.fit, E-commerce Mobile App Concept (2025)</strong>
+                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>End-to-end app flows, edge states, heuristic evaluation, competitor benchmark</p>
                 </div>
                 <div className="resume-project-item" style={{ padding: '0.65rem 0.85rem', background: '#F8FAFC', borderRadius: '6px', border: '1px solid #E2E8F0' }}>
-                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Party Booking Chatbot</strong>
-                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>Conversational UX · AI · User Flow · Chatbot Design</p>
+                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>KIMS Health, iOS Patient App Concept (2025)</strong>
+                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>iOS booking &amp; payment flow, paper prototypes to high-fidelity UI</p>
                 </div>
                 <div className="resume-project-item" style={{ padding: '0.65rem 0.85rem', background: '#F8FAFC', borderRadius: '6px', border: '1px solid #E2E8F0' }}>
-                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Website Revamps</strong>
-                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>UX/UI · Responsive Design · Information Architecture</p>
+                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>KIMS Hospital, Receptionist Dashboard Concept (2025)</strong>
+                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>Responsive dashboard on a 12-column grid</p>
                 </div>
                 <div className="resume-project-item" style={{ padding: '0.65rem 0.85rem', background: '#F8FAFC', borderRadius: '6px', border: '1px solid #E2E8F0' }}>
-                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Sagar World — Website Revamp</strong>
-                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>UX/UI · Web Design · Visual Design</p>
+                  <strong style={{ fontSize: '0.85rem', color: '#0F172A' }}>Party Booking Chatbot, Working Prototype</strong>
+                  <p style={{ fontSize: '0.78rem', color: '#475569', margin: '2px 0 0 0' }}>End-to-end booking conversation built with AI tools</p>
                 </div>
               </div>
             </div>
 
-            {/* Languages */}
+            {/* Education */}
             <div className="resume-block">
-              <h4 className="resume-block-title">Languages</h4>
-              <p className="resume-competency-line">
-                English, Hindi, Kannada
-              </p>
+              <h4 className="resume-block-title">Education</h4>
+              <div className="resume-exp-item">
+                <div className="resume-exp-headline">
+                  <span className="resume-exp-role">Bachelor of Visual Arts (BVA), Government Fine Art College, Dharwad</span>
+                  <span className="resume-exp-duration">Jan 2020 – Aug 2024</span>
+                </div>
+              </div>
             </div>
 
             {/* Footer Actions */}
@@ -146,14 +136,14 @@ export default function ResumeModal({ onClose }) {
                 Close Preview
               </button>
               <a
-                href="/Shreya%20Hegde%202026.pdf"
+                href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"
-                download="Shreya_Hegde_CV_2026.pdf"
+                download="Shreya_Hegde_Resume_2026.pdf"
               >
                 <Download size={15} style={{ marginRight: '6px' }} />
-                Download CV (PDF)
+                Download Resume (PDF)
               </a>
             </div>
 

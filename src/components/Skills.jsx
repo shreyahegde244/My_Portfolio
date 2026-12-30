@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { PenTool, Layers, MessageSquare } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import TypewriterHeading from './TypewriterHeading';
 
@@ -73,17 +74,17 @@ export default function Skills() {
   const toolCategories = [
     {
       title: "Design & UI Systems",
-      icon: "🎨",
+      icon: <PenTool size={17} strokeWidth={1.85} color="#00167A" aria-hidden="true" />,
       tools: portfolioData.tools.design
     },
     {
       title: "Prototyping & Handoff",
-      icon: "⚡",
+      icon: <Layers size={17} strokeWidth={1.85} color="#00167A" aria-hidden="true" />,
       tools: portfolioData.tools.prototyping
     },
     {
       title: "AI & Emerging Tech",
-      icon: "🤖",
+      icon: <MessageSquare size={17} strokeWidth={1.85} color="#00167A" aria-hidden="true" />,
       tools: portfolioData.tools.ai
     }
   ];

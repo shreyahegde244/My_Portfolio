@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 async function generatePDF() {
-  const executablePath = fs.existsSync('C:\\Program Files\\Google\Chrome\\Application\\chrome.exe')
+  const executablePath = fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
     ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
     : 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 
@@ -30,11 +30,12 @@ async function generatePDF() {
     path: pdfPath1,
     format: 'A4',
     printBackground: true,
+    preferCSSPageSize: true,
     margin: {
-      top: '18mm',
-      bottom: '18mm',
-      left: '20mm',
-      right: '20mm'
+      top: '0mm',
+      bottom: '0mm',
+      left: '0mm',
+      right: '0mm'
     }
   });
 

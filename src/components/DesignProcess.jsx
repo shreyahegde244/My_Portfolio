@@ -1,14 +1,15 @@
 import React, { useRef, useState } from 'react';
+import { Search, ListChecks, GitBranch, Layout, SlidersHorizontal, CheckCircle2 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import TypewriterHeading from './TypewriterHeading';
 
 const processIcons = [
-  "🔍", // 01 Understand
-  "🎯", // 02 Define
-  "📐", // 03 Explore
-  "🎨", // 04 Design
-  "⚡", // 05 Prototype
-  "🚀"  // 06 Refine
+  Search,            // 01 Understand
+  ListChecks,        // 02 Define
+  GitBranch,         // 03 Explore
+  Layout,            // 04 Design
+  SlidersHorizontal, // 05 Prototype
+  CheckCircle2       // 06 Refine
 ];
 
 function ProcessCard({ step, title, desc, index }) {
@@ -59,7 +60,10 @@ function ProcessCard({ step, title, desc, index }) {
 
       <div className="process-card-header">
         <div className="process-icon-box">
-          <span className="process-emoji-icon">{processIcons[index] || "✦"}</span>
+          {(() => {
+            const StepIcon = processIcons[index] || Layout;
+            return <StepIcon size={18} strokeWidth={1.85} color="#00167A" aria-hidden="true" />;
+          })()}
         </div>
         <span className="process-step-pill">Step {step}</span>
       </div>

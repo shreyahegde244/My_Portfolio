@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, MapPin, Send, ArrowUpRight, Zap } from 'lucide-react';
+import { Mail, MapPin, Send, ArrowUpRight, Clock } from 'lucide-react';
 import TypewriterHeading from './TypewriterHeading';
 
 const LinkedInIcon = () => (
@@ -123,13 +123,13 @@ export default function Contact() {
               {/* 6. Availability Container */}
               <div className="contact-channel-item contact-static-item">
                 <div className="contact-icon contact-icon-availability">
-                  <Zap size={18} />
+                  <Clock size={18} />
                 </div>
                 <div className="contact-item-text">
                   <span className="contact-item-label">Availability</span>
                   <span className="contact-item-val contact-status-green">
                     <span className="availability-pulse-dot"></span>
-                    Immediate Joining
+                    15 Days Notice Period
                   </span>
                 </div>
               </div>

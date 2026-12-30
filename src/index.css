@@ -1747,6 +1747,417 @@ section[id] {
   transform: scale(1.02);
 }
 
+/* Bespoke Mobile Flow Showcase Thumbnails (Organi.fit & KIMS Health) */
+.phone-showcase-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.15rem;
+  background-color: #EEF4FA;
+}
+
+.mini-phone {
+  width: 30%;
+  max-width: 128px;
+  height: 82%;
+  background: #FFFFFF;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  transition: transform 0.28s ease;
+}
+
+.mini-phone-center {
+  width: 34%;
+  max-width: 142px;
+  height: 92%;
+  border-color: #94A3B8;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.12);
+  z-index: 2;
+}
+
+.project-card:hover .mini-phone-center {
+  transform: translateY(-3px);
+}
+
+.mini-phone-notch {
+  width: 34%;
+  height: 4px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  margin: 2px auto 6px;
+  flex-shrink: 0;
+}
+
+.mini-phone-screen {
+  flex: 1;
+  background: #F8FAFC;
+  border-radius: 9px;
+  padding: 8px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  overflow: hidden;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.mp-brand {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.mp-brand-organi {
+  color: #1F6B43;
+}
+
+.mp-brand-kims {
+  color: #0B5CAD;
+}
+
+.mp-title {
+  font-size: 8.5px;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.2;
+}
+
+.mp-sub {
+  font-size: 6.5px;
+  color: #64748B;
+  line-height: 1.2;
+}
+
+.mp-otp-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  margin: 4px 0 2px;
+}
+
+.mp-otp-box {
+  height: 20px;
+  border-radius: 4px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.mp-otp-active {
+  border-color: #1F6B43;
+  color: #1F6B43;
+}
+
+.mp-link {
+  font-size: 6px;
+  font-weight: 600;
+}
+
+.mp-link-organi {
+  color: #1F6B43;
+}
+
+.mp-btn {
+  margin-top: auto;
+  border-radius: 5px;
+  padding: 4px 5px;
+  font-size: 6.5px;
+  font-weight: 600;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.mp-btn-organi {
+  background: #1F6B43;
+}
+
+.mp-btn-kims {
+  background: #0B5CAD;
+}
+
+.mp-outline-btn {
+  margin-top: auto;
+  border-radius: 5px;
+  padding: 3.5px 5px;
+  font-size: 6.2px;
+  font-weight: 600;
+  text-align: center;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+  background: #FEF2F2;
+}
+
+.mp-search-bar {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 5px;
+  padding: 3.5px 6px;
+  font-size: 6.2px;
+  color: #94A3B8;
+}
+
+.mp-cat-row {
+  display: flex;
+  gap: 3px;
+}
+
+.mp-cat-pill {
+  font-size: 5.8px;
+  font-weight: 600;
+  padding: 2px 5px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  color: #475569;
+}
+
+.mp-cat-organi {
+  background: #E6F4EC;
+  color: #1F6B43;
+}
+
+.mp-product-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 4px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.mp-product-img {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.mp-img-greens {
+  background: linear-gradient(135deg, #BBF7D0 0%, #4ADE80 100%);
+}
+
+.mp-img-honey {
+  background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 100%);
+}
+
+.mp-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mp-product-name {
+  font-size: 6.6px;
+  font-weight: 600;
+  color: #0F172A;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mp-product-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+.mp-price {
+  font-size: 7px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.mp-add-btn {
+  padding: 1.5px 5px;
+  border-radius: 3px;
+  font-size: 5.8px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.mp-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 3px;
+}
+
+.mp-track-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 6.5px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.mp-track-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #CBD5E1;
+  flex-shrink: 0;
+}
+
+.mp-dot-organi {
+  background: #1F6B43;
+}
+
+.mp-summary-box {
+  margin-top: 4px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 5px;
+  padding: 4px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 6.2px;
+  color: #475569;
+}
+
+.mp-summary-box strong {
+  color: #0F172A;
+  font-size: 6.8px;
+}
+
+.mp-doc-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 4.5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mp-doc-selected {
+  border-color: #0B5CAD;
+  background: #EFF6FF;
+}
+
+.mp-doc-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #E2E8F0;
+  color: #334155;
+  font-size: 6px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mp-avatar-kims {
+  background: #0B5CAD;
+  color: #FFFFFF;
+}
+
+.mp-date-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  margin-top: 2px;
+}
+
+.mp-date-pill {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 5px;
+  padding: 3px 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 5.5px;
+  color: #64748B;
+}
+
+.mp-date-pill strong {
+  font-size: 7.5px;
+  color: #0F172A;
+}
+
+.mp-date-active {
+  background: #0B5CAD;
+  border-color: #0B5CAD;
+  color: #DBEAFE;
+}
+
+.mp-date-active strong {
+  color: #FFFFFF;
+}
+
+.mp-slot-label {
+  font-size: 6px;
+  font-weight: 600;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.mp-slot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+}
+
+.mp-slot {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 4px;
+  padding: 3px 2px;
+  text-align: center;
+  font-size: 5.8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.mp-slot-active {
+  background: #EFF6FF;
+  border-color: #0B5CAD;
+  color: #0B5CAD;
+}
+
+.mp-pay-option {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mp-pay-selected {
+  border-color: #0B5CAD;
+  background: #EFF6FF;
+}
+
+.mp-radio {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid #94A3B8;
+  flex-shrink: 0;
+}
+
+.mp-radio-active {
+  border-color: #0B5CAD;
+  background: radial-gradient(circle, #0B5CAD 42%, transparent 48%);
+}
+
 /* Crisp Clean Mockups */
 .mockup-preview-wrapper {
   width: 100%;

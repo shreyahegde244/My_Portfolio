@@ -1,6 +1,9 @@
 import React, { useRef, useState } from 'react';
+import { Compass, Layout, MessageSquare, Layers, Workflow, PenTool } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import TypewriterHeading from './TypewriterHeading';
+
+const capabilityIcons = [Compass, Layout, MessageSquare, Layers, Workflow, PenTool];
 
 function CapabilityCard({ item, index }) {
   const cardRef = useRef(null);
@@ -28,7 +31,7 @@ function CapabilityCard({ item, index }) {
     setTilt({ rotateX: 0, rotateY: 0 });
   };
 
-  const icons = ["💡", "🎨", "🤖", "🧩", "⚡", "✨"];
+  const IconComponent = capabilityIcons[index] || Layout;
 
   return (
     <div
@@ -53,7 +56,9 @@ function CapabilityCard({ item, index }) {
       
       {/* Top Header */}
       <div className="capability-card-top">
-        <span className="capability-card-icon">{icons[index] || "✦"}</span>
+        <span className="capability-card-icon">
+          <IconComponent size={16} strokeWidth={1.85} color="#00167A" aria-hidden="true" />
+        </span>
         <span className="capability-card-index">0{index + 1}</span>
       </div>
 
